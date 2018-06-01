@@ -1,9 +1,5 @@
-Welcome to the averyfreemancom wiki!
-
-Wow, this is great.  I finally have a wiki that won't get hacked (presumably)
-
-My wiki was hacked. 
-
+Just figuring out how the Wiki works around here... don't need one for a website, really.
+C<This is code>
 How are the code blocks?
 {{{
 $ cat addfwrs.batq
@@ -79,5 +75,7 @@ ECHO.
 ECHO.
 :END
 }}}
+
+Looks like Creole editor lets you do a whole blocks of code, while the markdown just does chunks, not blocks.
 
 ## Also, mur.
