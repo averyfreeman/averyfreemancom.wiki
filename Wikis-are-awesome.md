@@ -6,10 +6,8 @@ My wiki was hacked.
 
 How are the code blocks?
 
-`$ cat addfwrs.bat
+`$ cat addfwrs.batq
 @echo off
-REM      BATCH FILE CREATED BY CHARLES DE HAVILLAND 10/09/2015
-REM      https://sites.google.com/site/mytools4000/home/allow-block-multiple-programs-through-windows-7-firewall
 cls
 net session >nul 2>&1
     if %errorLevel% == 0 (
@@ -57,20 +55,17 @@ ECHO.
 ECHO Press a key to exit ...
 pause >nul
 goto :eof
-
 :ColorText
 echo off
 <nul set /p ".=%DEL%" > "%~2"
 findstr /v /a:%1 /R "^$" "%~2" nul
 del "%~2" > nul 2>&1
 goto :eof
-
 :Finish
 Echo.
 Echo.
 Echo Batch ended...
 Goto :END
-
 :NOPERM
 ECHO.
 ECHO - You must run this file in Administrator mode
