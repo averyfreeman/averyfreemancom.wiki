@@ -1,5 +1,5 @@
 Just figuring out how the Wiki works around here... don't need one for a website, really.
-C<This is code>
+
 How are the code blocks?
 {{{
 $ cat addfwrs.batq
@@ -33,6 +33,7 @@ ECHO.
 ECHO.
 ECHO Press any key to continue  or  CTRL+C to terminate now ...
 pause >nul
+
 cls
 Echo.
 FOR /r %%G in ("*.exe") Do (@echo %%G
@@ -44,6 +45,7 @@ NETSH advfirewall firewall add rule name="%RULENAME%-%%~nxG" dir=in program="%%G
 FOR /r %%G in ("*.dll") Do (@echo %%G
 NETSH advfirewall firewall add rule name="%RULENAME%-%%~nxG" dir=out program="%%G" action="block" enable="yes")
 Echo.
+
   call :ColorText 0a "done"
 ECHO|set /p =" ... Goodbye"
 ECHO.
@@ -51,12 +53,14 @@ ECHO.
 ECHO Press a key to exit ...
 pause >nul
 goto :eof
+
 :ColorText
 echo off
 <nul set /p ".=%DEL%" > "%~2"
 findstr /v /a:%1 /R "^$" "%~2" nul
 del "%~2" > nul 2>&1
 goto :eof
+
 :Finish
 Echo.
 Echo.
@@ -73,6 +77,7 @@ Pause >NUL
 ECHO   goodbye
 ECHO.
 ECHO.
+
 :END
 }}}
 
