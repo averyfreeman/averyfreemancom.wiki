@@ -5,8 +5,8 @@ Wow, this is great.  I finally have a wiki that won't get hacked (presumably)
 My wiki was hacked. 
 
 How are the code blocks?
-
-`$ cat addfwrs.batq
+{{{
+$ cat addfwrs.batq
 @echo off
 cls
 net session >nul 2>&1
@@ -78,6 +78,6 @@ ECHO   goodbye
 ECHO.
 ECHO.
 :END
-`
+}}}
 
 ## Also, mur.
